@@ -1,11 +1,11 @@
 name,stars_per_hour,stars,age_days,language
-VIctory-NVIDIA,87.1,11055,5.3,Rust
-VIctory,82.82,14637,7.4,Rust
-nsp-box-emulator-x64,68.64,686,0.4,Python
-ebti,61.52,880,0.6,TypeScript
+VIctory-NVIDIA,85.9,11121,5.4,Rust
+VIctory,81.67,14641,7.5,Rust
+ebti,58.12,979,0.7,TypeScript
+nsp-box-emulator-x64,54.49,683,0.5,Python
 nsp-box-emulator-x64,52.3,756,0.6,Python
 code-blocks-session-manager-x64,48.02,520,0.5,Python
 parallels-desktop-setup,43.15,456,0.4,Python
 gnu-image-manipulation-program-portable-x64,42.89,464,0.5,Python
 do-not-stop-script-x64,41.38,471,0.5,Python
-geoserver-pro-x64,41.19,420,0.4,Python
+capture-one-pro-windows-x64,39.4,420,0.4,Python
